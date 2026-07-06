@@ -1,0 +1,71 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out
+*.idea/buildServerResources.xml
+
+### VS Code ###
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Mac OS ###
+.DS_Store
+
+### Logs ###
+*.log
+logs/
+
+### Node ###
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+### Docker ###
+docker-compose.override.yml
+
+# Environment
+.env
+!.env.example
+
+# Docker local volumes
+data/
+mysql-data/
+redis-data/
+
+# Keep build and delivery entrypoints trackable
+!pom.xml
+!backend/pom.xml
+!build.gradle
+!settings.gradle
+!docker-compose.yml
+!Dockerfile
+!backend/Dockerfile
+!frontend/Dockerfile
+!README.md

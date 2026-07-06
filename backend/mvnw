@@ -1,0 +1,54 @@
+#!/bin/sh
+
+# ----------------------------------------------------------------------------
+# Maven Start Up Batch script
+#
+# Required ENV vars:
+# ------------------
+#   JAVA_HOME - location of a JDK home dir
+#
+# Optional ENV vars
+# -----------------
+#   M2_HOME - location of maven2's installed home dir
+#   MAVEN_OPTS - parameters passed to the Java VM when running Maven
+#     e.g. to debug Maven itself, use
+#       set MAVEN_OPTS=-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000
+#   MAVEN_SKIP_RC - flag to disable loading of mavenrc files
+# ----------------------------------------------------------------------------
+
+if [ -z "$MAVEN_SKIP_RC" ] ; then
+
+  if [ -f /usr/local/etc/mavenrc ] ; then
+    . /usr/local/etc/mavenrc
+  fi
+
+  if [ -f /etc/mavenrc ] ; then
+    . /etc/mavenrc
+  fi
+
+  if [ -f "$HOME/.mavenrc" ] ; then
+    . "$HOME/.mavenrc"
+  fi
+
+fi
+
+if [ -z "$JAVA_HOME" ] ; then
+  if [ -n "$JAVA_JDK" ] ; then
+    JAVA_HOME="$JAVA_JDK"
+  elif [ -n "$JAVA_JRE" ] ; then
+    JAVA_HOME="$JAVA_JRE"
+  else
+    echo "Error: JAVA_HOME not found in your environment."
+    echo "Please set the JAVA_HOME variable in your environment to match the"
+    echo "location of your Java installation."
+    exit 1
+  fi
+fi
+
+if [ -z "$MAVEN_HOME" ] ; then
+  MAVEN_HOME=`dirname "$0"`/..
+fi
+
+MAVEN_OPTS="$MAVEN_OPTS -Dmaven.repo.local=$MAVEN_HOME/.m2/repository"
+
+exec "$JAVA_HOME/bin/java" $MAVEN_OPTS -classpath "$MAVEN_HOME/lib/maven-launcher-1.0.jar" org.codehaus.classworlds.Launcher "$@"

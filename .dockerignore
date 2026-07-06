@@ -1,0 +1,17 @@
+node_modules/
+dist/
+target/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+logs/
+*.swp
+*.swo
+*~
